@@ -1,0 +1,13 @@
+node_modules/
+**/node_modules/
+**/dist/
+**/*.tsbuildinfo
+server/export/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite-*
+*.log
+*.partial

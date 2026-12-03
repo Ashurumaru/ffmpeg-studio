@@ -1,0 +1,100 @@
+[
+  {
+    "id": "preset-transcribe-default",
+    "name": "transcribe.cmd (По умолчанию)",
+    "description": "Автоопределение языка, полная модель large-v3, форматы txt и srt, VAD включён, без контекста (-mc 0).",
+    "builtIn": true,
+    "params": {
+      "language": "auto",
+      "formats": ["txt", "srt"],
+      "translate": false,
+      "model": "ggml-large-v3.bin",
+      "threads": 0,
+      "noVad": false,
+      "useContext": false,
+      "recurse": false,
+      "force": false,
+      "keepWav": false,
+      "trackThem": 0,
+      "trackMe": 1,
+      "nameThem": "Собеседник",
+      "nameMe": "Я",
+      "leakThreshold": 0.8
+    },
+    "createdAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "preset-transcribe-ru-dialogue",
+    "name": "transcribe-ru.cmd (Диалог RU)",
+    "description": "Русский язык для обычных записей и 2-дорожечных записей OBS (Собеседник + Я, глоссарий, защита от протечки 0.8).",
+    "builtIn": true,
+    "params": {
+      "language": "ru",
+      "formats": ["txt", "srt"],
+      "translate": false,
+      "model": "ggml-large-v3.bin",
+      "threads": 0,
+      "noVad": false,
+      "useContext": false,
+      "recurse": false,
+      "force": false,
+      "keepWav": false,
+      "trackThem": 0,
+      "trackMe": 1,
+      "nameThem": "Собеседник",
+      "nameMe": "Я",
+      "leakThreshold": 0.8
+    },
+    "createdAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "preset-fast-q5",
+    "name": "Быстрый q5_0",
+    "description": "Облегчённая модель ggml-large-v3-q5_0.bin (~2 ГБ ОЗУ) и жадное декодирование (-bs 1 -bo 1) для быстрого чернового разбора.",
+    "builtIn": true,
+    "params": {
+      "language": "ru",
+      "formats": ["txt", "srt"],
+      "translate": false,
+      "model": "ggml-large-v3-q5_0.bin",
+      "threads": 0,
+      "noVad": false,
+      "useContext": false,
+      "recurse": false,
+      "force": false,
+      "keepWav": false,
+      "whisperArgs": "-bs 1 -bo 1",
+      "trackThem": 0,
+      "trackMe": 1,
+      "nameThem": "Собеседник",
+      "nameMe": "Я",
+      "leakThreshold": 0.8
+    },
+    "createdAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+    "id": "preset-max-large-v3",
+    "name": "Максимальный large-v3",
+    "description": "Эталонная модель ggml-large-v3.bin со всеми основными форматами вывода (txt, srt, vtt, json) и строгим VAD.",
+    "builtIn": true,
+    "params": {
+      "language": "ru",
+      "formats": ["txt", "srt", "vtt", "json"],
+      "translate": false,
+      "model": "ggml-large-v3.bin",
+      "threads": 0,
+      "noVad": false,
+      "useContext": false,
+      "recurse": false,
+      "force": false,
+      "keepWav": false,
+      "whisperArgs": "-sns -vt 0.6",
+      "trackThem": 0,
+      "trackMe": 1,
+      "nameThem": "Собеседник",
+      "nameMe": "Я",
+      "leakThreshold": 0.8
+    },
+    "createdAt": "2026-12-03T00:00:00.000Z"
+  }
+]
